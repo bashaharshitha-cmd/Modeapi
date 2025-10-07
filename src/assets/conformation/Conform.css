@@ -1,0 +1,114 @@
+/* Container centers content */
+body{
+    background-color: navajowhite;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Inner div for additional control */
+.hello {
+    text-align: center;
+}
+
+/* Button style */
+.btn {
+    padding: 12px 10px;
+    font-size: 16px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+/* Modal container */
+.hi {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 30px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    border-radius: 8px;
+    z-index: 1000;
+    font-family: Arial, sans-serif;
+}
+
+/* Title and close button container */
+.tittle {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* Close 'x' button */
+.tittle button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #999;
+}
+
+.tittle button:hover {
+    color: #000;
+}
+
+/* Heading and paragraph */
+.tittle h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #333;
+}
+
+.tittle p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Cancel and Continue buttons */
+.can, .cont {
+    padding: 10px 20px;
+    margin-right: 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.can {
+    background-color: rebeccapurple;
+    color: #333;
+}
+
+.can:hover {
+    background-color: #bbb;
+}
+
+.cont {
+    background-color: #007bff;
+    color: green;
+}
+
+.cont:hover {
+    background-color: #0056b3;
+}
+
